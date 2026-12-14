@@ -110,6 +110,10 @@ input{flex:1;min-width:0;font:600 16px var(--mono);padding:11px 12px;border-radi
 .legend .lg.part{background:rgba(56,189,248,.35);border-color:var(--a)}
 button:focus-visible,input:focus-visible{outline:2px solid var(--a);outline-offset:2px}
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
 <main>
@@ -227,5 +231,6 @@ setInterval(render,60000);
 render();
 })();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 </body>
 </html>
